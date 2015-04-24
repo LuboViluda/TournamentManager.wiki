@@ -10,8 +10,7 @@ Aplikace umožní interaktivně řídit florbalový turnaj. Zároveň bude uklá
 Data o turnajích se budou ukládat do XML databáze. Aplikace bude naprogramována pomocí jazyku C#.
 
 Rozdelenie úloh:
-Lúkáš Durčák-
 
-Lubomír Viluda-
-
-Tomáš Durčák-
+    Tomáš Durčák-
+    Lukáš Durčák-
+    Lubomír Viluda-
