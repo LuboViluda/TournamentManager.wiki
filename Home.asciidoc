@@ -1,0 +1,17 @@
+Vitajte na  TournamentManager wiki!
+
+Oficiální zadání:
+Aplikace umožní interaktivně řídit florbalový turnaj. Zároveň bude ukládat údaje o turnaji a bude evidovat historii turnajů včetně kompletních detailů. V rámci jednoho turnaje aplikace umožní řešit:
+
+    Rozlosování skupiny
+    Play-off
+    Finále
+
+Data o turnajích se budou ukládat do XML databáze. Aplikace bude naprogramována pomocí jazyku C#.
+
+Rozdelenie úloh:
+Lúkáš Durčák-
+
+Lubomír Viluda-
+
+Tomáš Durčák-
