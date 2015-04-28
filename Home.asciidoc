@@ -11,6 +11,6 @@ Data o turnajích se budou ukládat do XML databáze. Aplikace bude naprogramov�
 
 Rozdelenie úloh:
 
-    Tomáš Durčák-
-    Lukáš Durčák-
-    Lubomír Viluda-
+    Tomáš Durčák - grafický navrh a spracovanie, navrh štruktúry
+    Lukáš Durčák - dokumentacia, narh XML
+    Lubomír Viluda - implementacia 
