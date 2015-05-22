@@ -11,7 +11,7 @@ Data o turnajích se budou ukládat do XML databáze. Aplikace bude naprogramov�
 
 Rozdelenie úloh:
 
-    Tomáš Durčák, učo 410304   - team leader, návrh xml
+    Tomáš Durčák, učo 410304   - team leader, návrh xml, grafický návrh aplikácie
     Ľubomír Viluda, učo 409910 - programátor, návrh aplikácie
     Lukáš Durčák, učo 410117   - wiki stránky, prezentácia
     Tomáš Majerník, učo 422629 - dokumentácia, popis tried
