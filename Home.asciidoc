@@ -11,6 +11,17 @@ Data o turnajích se budou ukládat do XML databáze. Aplikace bude naprogramov�
 
 Rozdelenie úloh:
 
-    Tomáš Durčák - grafický navrh a spracovanie, navrh štruktúry
-    Lukáš Durčák - dokumentacia, narh XML
-    Lubomír Viluda - implementacia 
+    Tomáš Durčák, učo 410304   - team leader, návrh xml
+    Ľubomír Viluda, učo 409910 - programátor, návrh aplikácie
+    Lukáš Durčák, učo 410117   - wiki stránky, prezentácia
+    Tomáš Majerník, učo 422629 - dokumentácia, popis tried
+
+Popis aplikácie:
+
+Užívateľ manuálne zadá mená tímov a ich hráčov. Aplikácia rozlosuje skupiny a čas jednotlivých
+zápasov. Jednotlivé zápasy je možné spustiť potomocou tlačidla ,,RUN". Po začatí zápasu  sa spustí
+časomiera, ktorú je možné kedykoľvek zastaviť v priebehu zápasu. Užívateľ je schopný pomocou aplikácie
+pripočítavať strelené góly členom daného tímu. Počas celého turnaja sú užívateľovi dostupné štatistiky
+jednotlivých zápasov a strelených gólov. Po skončení základnej skupiny aplikácia vygeneruje play-off
+turnaja, ktoré funguje na rovnakom princípe. Kedykoľvek počas turnaja je možné jeho priebeh uložiť vo forme
+XML, alebo načítať už existujúci turnaj. Všetky údaje o turnaji sú po skončení uložené vo formáte XML.
